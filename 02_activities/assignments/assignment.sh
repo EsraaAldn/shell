@@ -29,7 +29,6 @@ unzip -q rawdata.zip
 
 # 1. Create a directory named data
 mkdir data
-
 # 2. Move the ./rawdata directory to ./data/raw (eg. move it into ./data and rename it to raw)
 mv ./rawdata ./data/raw
 # 3. List the contents of the ./data/raw directory
@@ -48,7 +47,6 @@ rm ./data/raw/*ipaddr*
 rm ./data/processed/user_logs/*ipaddr*
 # 8. Create a file named ./data/inventory.txt that lists all the files in the subfolders of ./d
 ls ./data/processed/*/* > ./data/inventory.txt
-
 ###########################################
 
 echo "Project setup is complete!"
